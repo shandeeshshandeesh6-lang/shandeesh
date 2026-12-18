@@ -6,351 +6,361 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OCTANE FITNESS STUDIO</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    scroll-behavior:smooth;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
-body{
-    font-family:'Poppins',sans-serif;
-    background:#080808;
-    color:white;
-    overflow-x:hidden;
+body {
+    background: #080808;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
 }
 
-:root{
-    --orange:#ff6b00;
-    --dark:#080808;
+:root {
+    --orange: #ff6a00;
+    --dark: #080808;
 }
 
-header{
-    position:fixed;
-    top:0;
-    width:100%;
-    padding:18px 8%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    background:rgba(0,0,0,.88);
-    backdrop-filter:blur(15px);
-    z-index:1000;
-    border-bottom:1px solid #222;
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.92);
+    z-index: 1000;
+    border-bottom: 1px solid #222;
 }
 
-.logo{
-    font-family:'Orbitron',sans-serif;
-    font-size:23px;
-    font-weight:900;
-    color:var(--orange);
-    letter-spacing:2px;
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--orange);
+    letter-spacing: 2px;
 }
 
-nav a{
-    color:white;
-    text-decoration:none;
-    margin-left:22px;
-    font-size:13px;
-    transition:.3s;
+nav {
+    display: flex;
+    gap: 22px;
 }
 
-nav a:hover{
-    color:var(--orange);
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    transition: .3s;
 }
 
-section{
-    padding:100px 8%;
+nav a:hover {
+    color: var(--orange);
 }
 
-.hero{
-    min-height:100vh;
-    display:flex;
-    align-items:center;
+.menu {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: var(--orange);
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 9% 70px;
     background:
-    linear-gradient(90deg,rgba(0,0,0,.95),rgba(0,0,0,.45)),
-    url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=90');
-    background-size:cover;
-    background-position:center;
+    linear-gradient(90deg, rgba(0,0,0,.95), rgba(0,0,0,.45)),
+    url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=2000&q=90');
+    background-size: cover;
+    background-position: center;
 }
 
-.hero-content{
-    max-width:750px;
-    animation:slideIn 1.2s ease;
+.hero-content {
+    max-width: 700px;
+    animation: slideUp 1.2s ease;
 }
 
-.hero h1{
-    font-family:'Orbitron',sans-serif;
-    font-size:clamp(42px,7vw,85px);
-    line-height:1.1;
+.hero h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(40px, 7vw, 75px);
+    line-height: 1.2;
+    margin-bottom: 20px;
 }
 
-.hero h1 span{
-    color:var(--orange);
-    text-shadow:0 0 25px #ff6b0066;
+.hero h1 span {
+    color: var(--orange);
+    text-shadow: 0 0 25px rgba(255,106,0,.5);
 }
 
-.hero p{
-    margin:25px 0;
-    color:#ccc;
-    font-size:17px;
+.hero p {
+    color: #ccc;
+    font-size: 16px;
+    margin-bottom: 30px;
 }
 
-.btn{
-    display:inline-block;
-    padding:14px 30px;
-    background:var(--orange);
-    color:white;
-    text-decoration:none;
-    border-radius:5px;
-    font-weight:700;
-    transition:.4s;
-    border:none;
-    cursor:pointer;
+.btn {
+    display: inline-block;
+    background: var(--orange);
+    color: white;
+    padding: 13px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+    border: 2px solid var(--orange);
+    cursor: pointer;
 }
 
-.btn:hover{
-    transform:translateY(-5px) scale(1.04);
-    box-shadow:0 0 25px #ff6b00;
+.btn:hover {
+    background: transparent;
+    color: var(--orange);
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px rgba(255,106,0,.4);
 }
 
-.section-title{
-    text-align:center;
-    margin-bottom:50px;
+section {
+    padding: 90px 8%;
 }
 
-.section-title h2{
-    font-family:'Orbitron',sans-serif;
-    font-size:clamp(27px,4vw,40px);
+.section-title {
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 34px;
+    margin-bottom: 45px;
 }
 
-.section-title span{
-    color:var(--orange);
+.section-title span {
+    color: var(--orange);
 }
 
-.section-title p{
-    color:#aaa;
-    margin-top:12px;
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
 }
 
-.about{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:45px;
-    align-items:center;
+.about img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255,106,0,.2);
 }
 
-.about img{
-    width:100%;
-    height:400px;
-    object-fit:cover;
-    border-radius:12px;
-    transition:.5s;
+.about p {
+    color: #bbb;
+    line-height: 1.9;
+    margin-bottom: 20px;
 }
 
-.about img:hover{
-    transform:scale(1.03);
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
 }
 
-.about h2{
-    font-size:35px;
-    margin-bottom:20px;
+.card {
+    background: #151515;
+    padding: 30px 22px;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    text-align: center;
+    transition: .4s;
 }
 
-.about h2 span{
-    color:var(--orange);
+.card:hover {
+    transform: translateY(-10px);
+    border-color: var(--orange);
+    box-shadow: 0 10px 30px rgba(255,106,0,.18);
 }
 
-.about p{
-    color:#bbb;
-    line-height:1.9;
-    margin-bottom:20px;
+.card h3 {
+    color: var(--orange);
+    margin-bottom: 12px;
 }
 
-.cards{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-    gap:25px;
+.card p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.7;
 }
 
-.card{
-    background:#151515;
-    padding:30px 22px;
-    border:1px solid #292929;
-    border-radius:12px;
-    transition:.5s;
-    transform-style:preserve-3d;
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
 }
 
-.card:hover{
-    transform:perspective(900px) rotateY(5deg) translateY(-12px);
-    border-color:var(--orange);
-    box-shadow:0 10px 35px #ff6b0025;
+.gallery-grid img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: .4s;
 }
 
-.card h3{
-    color:var(--orange);
-    margin-bottom:15px;
-    font-size:21px;
+.gallery-grid img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 20px var(--orange);
 }
 
-.card p{
-    color:#aaa;
-    line-height:1.7;
+.trainer img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
 }
 
-.gallery{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:18px;
+.price {
+    font-size: 32px;
+    color: var(--orange);
+    font-weight: 800;
+    margin: 15px 0;
 }
 
-.gallery img{
-    width:100%;
-    height:260px;
-    object-fit:cover;
-    border-radius:10px;
-    transition:.5s;
+.plan p {
+    margin: 10px 0;
 }
 
-.gallery img:hover{
-    transform:scale(1.04);
-    box-shadow:0 0 20px #ff6b0066;
+form {
+    max-width: 550px;
+    margin: auto;
+    display: grid;
+    gap: 15px;
 }
 
-.trainer img{
-    width:100%;
-    height:250px;
-    object-fit:cover;
-    border-radius:8px;
-    margin-bottom:15px;
+input, select {
+    width: 100%;
+    padding: 14px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background: #151515;
+    color: white;
+    outline: none;
 }
 
-.price{
-    font-size:35px;
-    color:var(--orange);
-    margin:15px 0;
-    font-weight:800;
+input:focus, select:focus {
+    border-color: var(--orange);
 }
 
-.card ul{
-    list-style:none;
-    margin:20px 0;
-    color:#bbb;
+.contact-info {
+    text-align: center;
+    line-height: 2.2;
+    color: #ccc;
+    margin-bottom: 30px;
 }
 
-.card li{
-    margin:10px 0;
+.contact-info strong {
+    color: var(--orange);
 }
 
-form{
-    max-width:600px;
-    margin:auto;
-    background:#151515;
-    padding:35px;
-    border-radius:12px;
-    border:1px solid #333;
+.map {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    border-radius: 12px;
+    margin-top: 20px;
 }
 
-input,select,textarea{
-    width:100%;
-    padding:14px;
-    margin:10px 0;
-    background:#252525;
-    color:white;
-    border:1px solid #444;
-    border-radius:5px;
-    outline:none;
-    font-family:inherit;
+.social {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 30px;
 }
 
-input:focus,select:focus,textarea:focus{
-    border-color:var(--orange);
+.social a {
+    padding: 13px 25px;
+    text-decoration: none;
+    color: white;
+    border: 1px solid var(--orange);
+    border-radius: 7px;
+    transition: .3s;
+    font-weight: 600;
 }
 
-.contact{
-    text-align:center;
-    background:#111;
+.social a:hover {
+    background: var(--orange);
+    transform: translateY(-5px);
+    box-shadow: 0 0 18px rgba(255,106,0,.5);
 }
 
-.contact p{
-    color:#bbb;
-    margin:12px;
+.whatsapp {
+    background: #128c4a;
+    border-color: #128c4a !important;
 }
 
-footer{
-    text-align:center;
-    padding:25px;
-    background:#050505;
-    color:#888;
-    border-top:1px solid #222;
+.whatsapp:hover {
+    background: #0b6936 !important;
 }
 
-.reveal{
-    opacity:0;
-    transform:translateY(45px);
-    transition:1s ease;
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111;
+    color: #999;
+    border-top: 1px solid #292929;
 }
 
-.reveal.active{
-    opacity:1;
-    transform:translateY(0);
+footer span {
+    color: var(--orange);
 }
 
-@keyframes slideIn{
-    from{opacity:0;transform:translateX(-60px);}
-    to{opacity:1;transform:translateX(0);}
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: 1s;
 }
 
-@keyframes pulse{
-    0%,100%{text-shadow:0 0 10px #ff6b00;}
-    50%{text-shadow:0 0 35px #ff6b00;}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
 }
 
-.hero h1 span{
-    animation:pulse 2s infinite;
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
 }
 
-.menu-btn{
-    display:none;
-    color:white;
-    font-size:25px;
-    cursor:pointer;
-}
-
-@media(max-width:850px){
-    nav{
-        display:none;
-        position:absolute;
-        top:70px;
-        right:0;
-        width:100%;
-        background:#101010;
-        padding:25px;
-        text-align:center;
+@media(max-width: 900px) {
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #101010;
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
     }
 
-    nav.show{
-        display:flex;
-        flex-direction:column;
+    nav.show {
+        display: flex;
     }
 
-    nav a{
-        margin:12px;
+    .menu {
+        display: block;
     }
 
-    .menu-btn{
-        display:block;
+    .about {
+        grid-template-columns: 1fr;
     }
 
-    .about{
-        grid-template-columns:1fr;
+    section {
+        padding: 75px 6%;
     }
 }
-
 </style>
 </head>
 
@@ -359,255 +369,251 @@ footer{
 <header>
     <div class="logo">OCTANE FITNESS</div>
 
-    <div class="menu-btn" onclick="toggleMenu()">☰</div>
-
     <nav id="navbar">
-        <a href="#home" onclick="closeMenu()">HOME</a>
-        <a href="#about" onclick="closeMenu()">ABOUT</a>
-        <a href="#services" onclick="closeMenu()">SERVICES</a>
-        <a href="#gallery" onclick="closeMenu()">GALLERY</a>
-        <a href="#trainers" onclick="closeMenu()">TRAINERS</a>
-        <a href="#plans" onclick="closeMenu()">PLANS</a>
-        <a href="#contact" onclick="closeMenu()">CONTACT</a>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#services">SERVICES</a>
+        <a href="#gallery">GALLERY</a>
+        <a href="#trainers">TRAINERS</a>
+        <a href="#plans">PLANS</a>
+        <a href="#contact">CONTACT</a>
     </nav>
+
+    <div class="menu" onclick="toggleMenu()">☰</div>
 </header>
 
 <!-- HOME -->
-
 <section class="hero" id="home">
     <div class="hero-content">
-        <h1>BUILD YOUR<br><span>STRENGTH</span></h1>
-        <p>Push Your Limits. Train Hard. Stay Strong.<br>
-        Welcome to OCTANE FITNESS STUDIO.</p>
-        <a href="#plans" class="btn">EXPLORE PLANS</a>
+        <h1>BUILD YOUR <span>STRENGTH</span></h1>
+        <p>Push Your Limits. Train Hard. Stay Strong. Transform Your Life With OCTANE FITNESS STUDIO.</p>
+        <a href="#plans" class="btn">JOIN NOW</a>
     </div>
 </section>
 
 <!-- ABOUT -->
-
 <section id="about" class="reveal">
+    <h2 class="section-title">ABOUT <span>US</span></h2>
+
     <div class="about">
-        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1000&q=85" alt="Gym training">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=85" alt="Gym interior">
 
         <div>
-            <h2>ABOUT <span>OCTANE</span></h2>
+            <h2>WELCOME TO OCTANE FITNESS STUDIO</h2>
+            <br>
             <p>
-                OCTANE FITNESS STUDIO is a modern fitness destination
-                designed to support your fitness journey.
-                We provide a motivating environment, quality equipment
-                and guided training sessions.
+                OCTANE FITNESS STUDIO is a place where dedication meets determination.
+                Our goal is to help you build strength, improve fitness and develop a healthy lifestyle.
             </p>
             <p>
-                Whether you are starting your fitness journey or
-                developing your training routine, we are here to
-                support your progress.
+                Whether you are a beginner or an experienced athlete,
+                we provide a motivating environment to help you achieve your fitness goals.
             </p>
-            <a href="#contact" class="btn">JOIN US</a>
+            <a href="#contact" class="btn">CONTACT US</a>
         </div>
     </div>
 </section>
 
 <!-- SERVICES -->
-
 <section id="services" class="reveal">
-    <div class="section-title">
-        <h2>OUR <span>SERVICES</span></h2>
-        <p>Everything you need for your fitness journey.</p>
-    </div>
+    <h2 class="section-title">OUR <span>SERVICES</span></h2>
 
     <div class="cards">
         <div class="card">
-            <h3>💪 Strength Training</h3>
-            <p>Build strength with guided resistance and weight training.</p>
+            <h3>STRENGTH TRAINING</h3>
+            <p>Build strength and improve your overall fitness with structured training.</p>
         </div>
 
         <div class="card">
-            <h3>🏃 Cardio Training</h3>
-            <p>Improve fitness and stamina with cardio activities.</p>
+            <h3>CARDIO TRAINING</h3>
+            <p>Improve stamina and cardiovascular fitness with cardio exercises.</p>
         </div>
 
         <div class="card">
-            <h3>🏋️ Personal Training</h3>
-            <p>Get guidance and support from fitness trainers.</p>
+            <h3>PERSONAL TRAINING</h3>
+            <p>Get guidance and support to work towards your fitness goals.</p>
         </div>
 
         <div class="card">
-            <h3>🔥 Functional Fitness</h3>
-            <p>Practice movements that support everyday fitness.</p>
+            <h3>FUNCTIONAL FITNESS</h3>
+            <p>Improve balance, flexibility, mobility and everyday movement.</p>
         </div>
     </div>
 </section>
 
 <!-- GALLERY -->
-
 <section id="gallery" class="reveal">
-    <div class="section-title">
-        <h2>FITNESS <span>GALLERY</span></h2>
-        <p>Explore our training environment.</p>
-    </div>
+    <h2 class="section-title">GYM <span>GALLERY</span></h2>
 
-    <div class="gallery">
-        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=85" alt="Gym interior">
-        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=85" alt="Weight training">
-        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=85" alt="Fitness workout">
-        <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=800&q=85" alt="Gym equipment">
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Gym equipment">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80" alt="Gym workout">
+        <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=80" alt="Fitness training">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="Fitness exercise">
     </div>
 </section>
 
 <!-- TRAINERS -->
-
 <section id="trainers" class="reveal">
-    <div class="section-title">
-        <h2>OUR <span>TRAINERS</span></h2>
-        <p>Professional guidance for your fitness journey.</p>
-    </div>
+    <h2 class="section-title">OUR <span>TRAINERS</span></h2>
 
     <div class="cards">
         <div class="card trainer">
-            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=700&q=85" alt="Fitness trainer">
-            <h3>Fitness Trainer</h3>
-            <p>Strength and workout guidance.</p>
+            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=800&q=80" alt="Fitness trainer">
+            <h3>FITNESS TRAINER</h3>
+            <p>Strength and fitness guidance.</p>
         </div>
 
         <div class="card trainer">
-            <img src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa?auto=format&fit=crop&w=700&q=85" alt="Personal training">
-            <h3>Personal Trainer</h3>
-            <p>Individual training support.</p>
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=800&q=80" alt="Personal trainer">
+            <h3>PERSONAL TRAINER</h3>
+            <p>Personal fitness support.</p>
         </div>
 
         <div class="card trainer">
-            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=85" alt="Strength training">
-            <h3>Strength Coach</h3>
-            <p>Guidance for strength exercises.</p>
+            <img src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa?auto=format&fit=crop&w=800&q=80" alt="Workout coach">
+            <h3>WORKOUT COACH</h3>
+            <p>Workout and exercise guidance.</p>
         </div>
     </div>
 </section>
 
-<!-- MEMBERSHIP -->
-
+<!-- PLANS -->
 <section id="plans" class="reveal">
-    <div class="section-title">
-        <h2>MEMBERSHIP <span>PLANS</span></h2>
-        <p>Choose a plan that suits your schedule.</p>
-    </div>
+    <h2 class="section-title">MEMBERSHIP <span>PLANS</span></h2>
 
     <div class="cards">
-        <div class="card">
+        <div class="card plan">
             <h3>BASIC PLAN</h3>
             <div class="price">₹999</div>
             <p>1 Month Membership</p>
-            <ul>
-                <li>✔ Gym Access</li>
-                <li>✔ Basic Equipment</li>
-                <li>✔ General Guidance</li>
-            </ul>
-            <a href="#register" class="btn">JOIN NOW</a>
+            <p>Gym Access</p>
+            <p>Basic Workout Guidance</p>
+            <a href="#register" class="btn">SELECT PLAN</a>
         </div>
 
-        <div class="card">
+        <div class="card plan">
             <h3>PREMIUM PLAN</h3>
             <div class="price">₹2499</div>
             <p>3 Months Membership</p>
-            <ul>
-                <li>✔ Gym Access</li>
-                <li>✔ Cardio Training</li>
-                <li>✔ Trainer Guidance</li>
-            </ul>
-            <a href="#register" class="btn">JOIN NOW</a>
+            <p>Gym Access</p>
+            <p>Workout Guidance</p>
+            <a href="#register" class="btn">SELECT PLAN</a>
         </div>
 
-        <div class="card">
+        <div class="card plan">
             <h3>PRO PLAN</h3>
             <div class="price">₹4999</div>
             <p>6 Months Membership</p>
-            <ul>
-                <li>✔ Gym Access</li>
-                <li>✔ Personal Guidance</li>
-                <li>✔ Fitness Support</li>
-            </ul>
-            <a href="#register" class="btn">JOIN NOW</a>
+            <p>Gym Access</p>
+            <p>Personal Training Support</p>
+            <a href="#register" class="btn">SELECT PLAN</a>
         </div>
     </div>
 </section>
 
 <!-- REGISTRATION -->
-
 <section id="register" class="reveal">
-    <div class="section-title">
-        <h2>MEMBER <span>REGISTRATION</span></h2>
-        <p>Start your fitness journey with us.</p>
-    </div>
+    <h2 class="section-title">MEMBER <span>REGISTRATION</span></h2>
 
     <form onsubmit="registerMember(event)">
         <input type="text" placeholder="Enter Your Name" required>
         <input type="email" placeholder="Enter Your Email" required>
-        <input type="tel" placeholder="Enter Phone Number" required>
+        <input type="tel" placeholder="Enter Your Phone Number" required>
 
         <select required>
             <option value="">Select Membership Plan</option>
-            <option>Basic Plan - ₹999</option>
-            <option>Premium Plan - ₹2499</option>
-            <option>Pro Plan - ₹4999</option>
+            <option>Basic - ₹999</option>
+            <option>Premium - ₹2499</option>
+            <option>Pro - ₹4999</option>
         </select>
 
-        <button type="submit" class="btn">REGISTER NOW</button>
+        <button class="btn" type="submit">REGISTER NOW</button>
     </form>
 </section>
 
-<!-- CONTACT -->
+<!-- CONTACT AND LOCATION -->
+<section id="contact" class="reveal">
+    <h2 class="section-title">CONTACT <span>US</span></h2>
 
-<section id="contact" class="contact reveal">
-    <div class="section-title">
-        <h2>CONTACT <span>US</span></h2>
-        <p>We are ready to support your fitness journey.</p>
+    <div class="contact-info">
+        <h2>OCTANE FITNESS STUDIO</h2>
+        <p><strong>Phone:</strong> +91 8667881124</p>
+        <p><strong>Email:</strong> octanefitness@gmail.com</p>
+        <p><strong>Opening Hours:</strong> Monday - Saturday | 5 AM - 10 PM</p>
+        <p><strong>Location:</strong> Erode, Tamil Nadu</p>
     </div>
 
-    <p>📍 OCTANE FITNESS STUDIO</p>
-    <p>📞 +91 8667881124</p>
-    <p>✉ octanefitness@gmail.com</p>
-    <p>⏰ Monday - Saturday | 5 AM - 10 PM</p>
+    <h3 style="text-align:center;color:#ff6a00;">FIND OUR LOCATION</h3>
 
-    <a href="#register" class="btn">BECOME A MEMBER</a>
+    <iframe
+        class="map"
+        src="https://www.google.com/maps?q=Erode,Tamil%20Nadu&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+    <div style="text-align:center;margin-top:20px;">
+        <a class="btn" target="_blank"
+           href="https://www.google.com/maps/search/?api=1&query=Erode%2C+Tamil+Nadu">
+           OPEN GOOGLE MAPS
+        </a>
+    </div>
+
+    <!-- SOCIAL MEDIA -->
+    <h3 style="text-align:center;color:#ff6a00;margin-top:45px;">
+        CONNECT WITH US
+    </h3>
+
+    <div class="social">
+        <a href="https://www.instagram.com/" target="_blank">
+            INSTAGRAM
+        </a>
+
+        <a href="https://www.facebook.com/" target="_blank">
+            FACEBOOK
+        </a>
+
+        <a class="whatsapp"
+           href="https://wa.me/918667881124"
+           target="_blank">
+            WHATSAPP
+        </a>
+    </div>
 </section>
 
 <footer>
-    <p>© 2026 OCTANE FITNESS STUDIO | ALL RIGHTS RESERVED</p>
-    <p>POWER • STRENGTH • FITNESS</p>
+    <p>© 2026 <span>OCTANE FITNESS STUDIO</span>. All Rights Reserved.</p>
+    <p>DESIGNED FOR FITNESS. BUILT FOR STRENGTH.</p>
 </footer>
 
 <script>
-
-// Mobile Menu
-
-function toggleMenu(){
+function toggleMenu() {
     document.getElementById("navbar").classList.toggle("show");
 }
 
-function closeMenu(){
-    document.getElementById("navbar").classList.remove("show");
+document.querySelectorAll("nav a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("navbar").classList.remove("show");
+    });
+});
+
+function registerMember(event) {
+    event.preventDefault();
+    alert("Thank you for choosing OCTANE FITNESS STUDIO! Please contact us to complete your registration.");
 }
 
-// Scroll Reveal Animation
-
-const observer = new IntersectionObserver((entries)=>{
-    entries.forEach(entry=>{
-        if(entry.isIntersecting){
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
             entry.target.classList.add("active");
         }
     });
-},{threshold:0.12});
+}, { threshold: 0.15 });
 
-document.querySelectorAll(".reveal").forEach(element=>{
-    observer.observe(element);
+document.querySelectorAll(".reveal").forEach(section => {
+    observer.observe(section);
 });
-
-// Registration Demo
-
-function registerMember(event){
-    event.preventDefault();
-    alert("Thank you for choosing OCTANE FITNESS STUDIO! Registration demo completed.");
-}
-
 </script>
 
 </body>
