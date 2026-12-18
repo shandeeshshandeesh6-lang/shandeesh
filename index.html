@@ -4,792 +4,609 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>IRON FORCE | Premium Fitness Club</title>
+<title>OCTANE FITNESS STUDIO</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-    scroll-behavior: smooth;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
 }
 
-html { scroll-padding-top: 85px; }
-
-body {
-    background: #080808;
-    color: white;
-    overflow-x: hidden;
+body{
+    font-family:'Poppins',sans-serif;
+    background:#080808;
+    color:white;
+    overflow-x:hidden;
 }
 
-:root {
-    --red: #ff3030;
-    --dark: #151515;
+:root{
+    --orange:#ff6b00;
+    --dark:#080808;
 }
 
-/* NAVBAR */
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 7%;
-    background: rgba(0,0,0,.92);
-    backdrop-filter: blur(15px);
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    border-bottom: 1px solid #333;
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,.88);
+    backdrop-filter:blur(15px);
+    z-index:1000;
+    border-bottom:1px solid #222;
 }
 
-.logo {
-    font-size: 28px;
-    font-weight: 900;
-    color: var(--red);
-    letter-spacing: 2px;
-    text-shadow: 0 0 15px red;
+.logo{
+    font-family:'Orbitron',sans-serif;
+    font-size:23px;
+    font-weight:900;
+    color:var(--orange);
+    letter-spacing:2px;
 }
 
-nav {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:22px;
+    font-size:13px;
+    transition:.3s;
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
-    transition: .3s;
+nav a:hover{
+    color:var(--orange);
 }
 
-nav a:hover { color: var(--red); }
-
-.login-btn {
-    background: var(--red);
-    padding: 10px 18px;
-    border-radius: 5px;
-    color: white;
-    border: none;
-    cursor: pointer;
-    font-weight: bold;
+section{
+    padding:100px 8%;
 }
 
-/* HERO */
-.hero {
-    min-height: 650px;
-    display: flex;
-    align-items: center;
-    padding: 80px 10%;
-    position: relative;
-    overflow: hidden;
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
     background:
-    linear-gradient(90deg, #000 15%, #0009),
-    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600")
-    center/cover;
+    linear-gradient(90deg,rgba(0,0,0,.95),rgba(0,0,0,.45)),
+    url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=90');
+    background-size:cover;
+    background-position:center;
 }
 
-.hero::after {
-    content: "";
-    position: absolute;
-    width: 350px;
-    height: 350px;
-    border: 2px solid #ff303044;
-    border-radius: 50%;
-    right: 10%;
-    animation: rotate 12s linear infinite;
-    box-shadow: 0 0 50px #ff303044;
+.hero-content{
+    max-width:750px;
+    animation:slideIn 1.2s ease;
 }
 
-.hero-content {
-    position: relative;
-    z-index: 2;
-    animation: slideIn 1.2s ease;
+.hero h1{
+    font-family:'Orbitron',sans-serif;
+    font-size:clamp(42px,7vw,85px);
+    line-height:1.1;
 }
 
-.hero h1 {
-    font-size: clamp(45px, 7vw, 78px);
-    font-weight: 900;
-    line-height: 1.1;
-    margin-bottom: 20px;
+.hero h1 span{
+    color:var(--orange);
+    text-shadow:0 0 25px #ff6b0066;
 }
 
-.hero h1 span { color: var(--red); }
-
-.hero p {
-    font-size: 19px;
-    color: #ddd;
-    margin-bottom: 30px;
+.hero p{
+    margin:25px 0;
+    color:#ccc;
+    font-size:17px;
 }
 
-.btn {
-    display: inline-block;
-    padding: 14px 28px;
-    background: linear-gradient(45deg, #b90000, #ff3030);
-    color: white;
-    border-radius: 6px;
-    text-decoration: none;
-    border: none;
-    cursor: pointer;
-    font-weight: bold;
-    transition: .4s;
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:var(--orange);
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:700;
+    transition:.4s;
+    border:none;
+    cursor:pointer;
 }
 
-.btn:hover {
-    transform: translateY(-5px) scale(1.05);
-    box-shadow: 0 10px 30px #ff303088;
+.btn:hover{
+    transform:translateY(-5px) scale(1.04);
+    box-shadow:0 0 25px #ff6b00;
 }
 
-/* COMMON SECTIONS */
-section {
-    padding: 80px 8%;
-    text-align: center;
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
 }
 
-.section-title {
-    font-size: 38px;
-    margin-bottom: 40px;
-    font-weight: 900;
+.section-title h2{
+    font-family:'Orbitron',sans-serif;
+    font-size:clamp(27px,4vw,40px);
 }
 
-.section-title span { color: var(--red); }
-
-.dark-section {
-    background: #151515;
+.section-title span{
+    color:var(--orange);
 }
 
-/* SCROLL ANIMATION */
-.reveal {
-    opacity: 0;
-    transform: translateY(45px);
-    transition: opacity .9s ease, transform .9s ease;
+.section-title p{
+    color:#aaa;
+    margin-top:12px;
 }
 
-.reveal.active {
-    opacity: 1;
-    transform: translateY(0);
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:45px;
+    align-items:center;
 }
 
-/* ABOUT */
-.about-text {
-    max-width: 850px;
-    margin: auto;
-    line-height: 2;
-    color: #ccc;
-    font-size: 17px;
+.about img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:.5s;
 }
 
-/* CARDS */
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 25px;
-    perspective: 1000px;
+.about img:hover{
+    transform:scale(1.03);
 }
 
-.card {
-    padding: 30px 22px;
-    background: linear-gradient(145deg, #252525, #101010);
-    border: 1px solid #333;
-    border-bottom: 3px solid var(--red);
-    border-radius: 13px;
-    transition: .5s;
+.about h2{
+    font-size:35px;
+    margin-bottom:20px;
 }
 
-.card:hover {
-    transform: translateY(-12px) rotateX(4deg);
-    box-shadow: 0 15px 35px #ff303044;
+.about h2 span{
+    color:var(--orange);
 }
 
-.card h3 {
-    color: var(--red);
-    margin-bottom: 17px;
+.about p{
+    color:#bbb;
+    line-height:1.9;
+    margin-bottom:20px;
 }
 
-.card p {
-    color: #ccc;
-    line-height: 1.8;
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
 }
 
-/* GALLERY */
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 20px;
+.card{
+    background:#151515;
+    padding:30px 22px;
+    border:1px solid #292929;
+    border-radius:12px;
+    transition:.5s;
+    transform-style:preserve-3d;
 }
 
-.gallery img {
-    width: 100%;
-    height: 240px;
-    object-fit: cover;
-    border-radius: 12px;
-    transition: .5s;
-    border: 2px solid #333;
+.card:hover{
+    transform:perspective(900px) rotateY(5deg) translateY(-12px);
+    border-color:var(--orange);
+    box-shadow:0 10px 35px #ff6b0025;
 }
 
-.gallery img:hover {
-    transform: scale(1.05);
-    border-color: var(--red);
-    box-shadow: 0 10px 30px #ff303044;
+.card h3{
+    color:var(--orange);
+    margin-bottom:15px;
+    font-size:21px;
 }
 
-/* TRAINERS */
-.trainer img {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
-    border-radius: 10px;
-    margin-bottom: 18px;
+.card p{
+    color:#aaa;
+    line-height:1.7;
 }
 
-/* PLANS */
-.price {
-    color: var(--red);
-    font-size: 35px;
-    font-weight: bold;
-    margin: 20px;
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:18px;
 }
 
-/* FORMS */
-.form-box {
-    max-width: 550px;
-    margin: auto;
-    background: #1c1c1c;
-    padding: 30px;
-    border-radius: 12px;
-    border: 1px solid #333;
+.gallery img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:.5s;
 }
 
-.form-box input,
-.form-box select,
-.form-box textarea {
-    width: 100%;
-    padding: 14px;
-    margin: 10px 0;
-    border: 1px solid #444;
-    background: #101010;
-    color: white;
-    border-radius: 6px;
-    outline: none;
+.gallery img:hover{
+    transform:scale(1.04);
+    box-shadow:0 0 20px #ff6b0066;
 }
 
-.form-box input:focus,
-.form-box select:focus,
-.form-box textarea:focus {
-    border-color: var(--red);
+.trainer img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:8px;
+    margin-bottom:15px;
 }
 
-.form-box button {
-    width: 100%;
-    margin-top: 15px;
+.price{
+    font-size:35px;
+    color:var(--orange);
+    margin:15px 0;
+    font-weight:800;
 }
 
-.message {
-    color: #55ed8b;
-    margin-top: 15px;
-    font-weight: bold;
+.card ul{
+    list-style:none;
+    margin:20px 0;
+    color:#bbb;
 }
 
-/* FITNESS PLANNER */
-.planner {
-    max-width: 550px;
-    margin: auto;
-    background: #1c1c1c;
-    padding: 30px;
-    border-radius: 12px;
+.card li{
+    margin:10px 0;
 }
 
-.planner select,
-.planner input {
-    width: 100%;
-    padding: 14px;
-    margin: 12px 0;
-    background: #080808;
-    color: white;
-    border: 1px solid #444;
-    border-radius: 6px;
+form{
+    max-width:600px;
+    margin:auto;
+    background:#151515;
+    padding:35px;
+    border-radius:12px;
+    border:1px solid #333;
 }
 
-/* CONTACT */
-.contact p {
-    margin: 20px;
-    color: #ddd;
+input,select,textarea{
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    background:#252525;
+    color:white;
+    border:1px solid #444;
+    border-radius:5px;
+    outline:none;
+    font-family:inherit;
 }
 
-/* FOOTER */
-footer {
-    background: #050505;
-    padding: 30px;
-    text-align: center;
-    color: #aaa;
-    line-height: 2;
+input:focus,select:focus,textarea:focus{
+    border-color:var(--orange);
 }
 
-/* LOGIN MODAL */
-.modal {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: #000c;
-    z-index: 2000;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
+.contact{
+    text-align:center;
+    background:#111;
 }
 
-.modal-content {
-    background: #1b1b1b;
-    padding: 30px;
-    width: 100%;
-    max-width: 420px;
-    border: 1px solid var(--red);
-    border-radius: 12px;
-    position: relative;
-    animation: popup .4s ease;
+.contact p{
+    color:#bbb;
+    margin:12px;
 }
 
-.close {
-    position: absolute;
-    right: 18px;
-    top: 12px;
-    font-size: 27px;
-    cursor: pointer;
+footer{
+    text-align:center;
+    padding:25px;
+    background:#050505;
+    color:#888;
+    border-top:1px solid #222;
 }
 
-.modal-content h2 {
-    color: var(--red);
-    text-align: center;
-    margin-bottom: 20px;
+.reveal{
+    opacity:0;
+    transform:translateY(45px);
+    transition:1s ease;
 }
 
-.modal-content input {
-    width: 100%;
-    padding: 13px;
-    margin: 9px 0;
-    background: #080808;
-    color: white;
-    border: 1px solid #444;
-    border-radius: 5px;
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
 }
 
-.modal-content button {
-    width: 100%;
-    margin-top: 12px;
+@keyframes slideIn{
+    from{opacity:0;transform:translateX(-60px);}
+    to{opacity:1;transform:translateX(0);}
 }
 
-.switch {
-    text-align: center;
-    margin-top: 18px;
-    color: #ccc;
+@keyframes pulse{
+    0%,100%{text-shadow:0 0 10px #ff6b00;}
+    50%{text-shadow:0 0 35px #ff6b00;}
 }
 
-.switch span {
-    color: var(--red);
-    cursor: pointer;
+.hero h1 span{
+    animation:pulse 2s infinite;
 }
 
-/* ANIMATIONS */
-@keyframes slideIn {
-    from { opacity: 0; transform: translateX(-70px); }
-    to { opacity: 1; transform: translateX(0); }
+.menu-btn{
+    display:none;
+    color:white;
+    font-size:25px;
+    cursor:pointer;
 }
 
-@keyframes rotate {
-    from { transform: rotate(0deg); }
-    to { transform: rotate(360deg); }
-}
-
-@keyframes popup {
-    from { transform: scale(.8); opacity: 0; }
-    to { transform: scale(1); opacity: 1; }
-}
-
-/* MOBILE */
-@media(max-width: 700px) {
-    header {
-        flex-direction: column;
-        gap: 18px;
+@media(max-width:850px){
+    nav{
+        display:none;
+        position:absolute;
+        top:70px;
+        right:0;
+        width:100%;
+        background:#101010;
+        padding:25px;
+        text-align:center;
     }
 
-    nav {
-        justify-content: center;
-        gap: 12px;
+    nav.show{
+        display:flex;
+        flex-direction:column;
     }
 
-    nav a { font-size: 12px; }
-
-    .hero { min-height: 520px; }
-
-    .hero::after {
-        width: 180px;
-        height: 180px;
-        right: -50px;
+    nav a{
+        margin:12px;
     }
 
-    section { padding: 60px 6%; }
-
-    .section-title { font-size: 30px; }
-}
-
-@media(prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-        animation: none !important;
-        scroll-behavior: auto !important;
-        transition: none !important;
+    .menu-btn{
+        display:block;
     }
 
-    .reveal {
-        opacity: 1;
-        transform: none;
+    .about{
+        grid-template-columns:1fr;
     }
 }
+
 </style>
 </head>
 
 <body>
 
-<!-- NAVBAR -->
 <header>
-    <div class="logo">IRON FORCE</div>
+    <div class="logo">OCTANE FITNESS</div>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#trainers">Trainers</a>
-        <a href="#plans">Plans</a>
-        <a href="#contact">Contact</a>
-        <button class="login-btn" onclick="openModal()">Login</button>
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+    <nav id="navbar">
+        <a href="#home" onclick="closeMenu()">HOME</a>
+        <a href="#about" onclick="closeMenu()">ABOUT</a>
+        <a href="#services" onclick="closeMenu()">SERVICES</a>
+        <a href="#gallery" onclick="closeMenu()">GALLERY</a>
+        <a href="#trainers" onclick="closeMenu()">TRAINERS</a>
+        <a href="#plans" onclick="closeMenu()">PLANS</a>
+        <a href="#contact" onclick="closeMenu()">CONTACT</a>
     </nav>
 </header>
 
 <!-- HOME -->
-<div class="hero" id="home">
+
+<section class="hero" id="home">
     <div class="hero-content">
-        <h1>BUILD YOUR<br><span>BEST VERSION</span></h1>
-        <p>Train Hard. Stay Strong. Never Give Up.</p>
-        <a href="#plans" class="btn">JOIN OUR GYM</a>
+        <h1>BUILD YOUR<br><span>STRENGTH</span></h1>
+        <p>Push Your Limits. Train Hard. Stay Strong.<br>
+        Welcome to OCTANE FITNESS STUDIO.</p>
+        <a href="#plans" class="btn">EXPLORE PLANS</a>
     </div>
-</div>
+</section>
 
 <!-- ABOUT -->
-<section class="dark-section reveal" id="about">
-    <h2 class="section-title">ABOUT <span>US</span></h2>
-    <p class="about-text">
-        Welcome to IRON FORCE FITNESS CLUB!
-        We provide a motivating environment, modern equipment
-        and professional fitness guidance to help you achieve
-        your fitness goals. Our mission is to make fitness
-        an enjoyable part of everyday life.
-    </p>
+
+<section id="about" class="reveal">
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1000&q=85" alt="Gym training">
+
+        <div>
+            <h2>ABOUT <span>OCTANE</span></h2>
+            <p>
+                OCTANE FITNESS STUDIO is a modern fitness destination
+                designed to support your fitness journey.
+                We provide a motivating environment, quality equipment
+                and guided training sessions.
+            </p>
+            <p>
+                Whether you are starting your fitness journey or
+                developing your training routine, we are here to
+                support your progress.
+            </p>
+            <a href="#contact" class="btn">JOIN US</a>
+        </div>
+    </div>
 </section>
 
 <!-- SERVICES -->
-<section class="reveal" id="services">
-    <h2 class="section-title">OUR <span>SERVICES</span></h2>
+
+<section id="services" class="reveal">
+    <div class="section-title">
+        <h2>OUR <span>SERVICES</span></h2>
+        <p>Everything you need for your fitness journey.</p>
+    </div>
 
     <div class="cards">
         <div class="card">
             <h3>💪 Strength Training</h3>
-            <p>Build strength with modern equipment and guided workouts.</p>
+            <p>Build strength with guided resistance and weight training.</p>
         </div>
 
         <div class="card">
             <h3>🏃 Cardio Training</h3>
-            <p>Improve stamina and cardiovascular fitness.</p>
+            <p>Improve fitness and stamina with cardio activities.</p>
         </div>
 
         <div class="card">
             <h3>🏋️ Personal Training</h3>
-            <p>Get personalized guidance from fitness trainers.</p>
+            <p>Get guidance and support from fitness trainers.</p>
         </div>
 
         <div class="card">
-            <h3>🧘 Yoga & Fitness</h3>
-            <p>Improve flexibility, balance and overall wellness.</p>
+            <h3>🔥 Functional Fitness</h3>
+            <p>Practice movements that support everyday fitness.</p>
         </div>
     </div>
 </section>
 
 <!-- GALLERY -->
-<section class="dark-section reveal" id="gallery">
-    <h2 class="section-title">GYM <span>GALLERY</span></h2>
+
+<section id="gallery" class="reveal">
+    <div class="section-title">
+        <h2>FITNESS <span>GALLERY</span></h2>
+        <p>Explore our training environment.</p>
+    </div>
 
     <div class="gallery">
-        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700" alt="Gym interior">
-        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=700" alt="Strength training">
-        <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=700" alt="Gym workout">
-        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=700" alt="Fitness training">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=85" alt="Gym interior">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=85" alt="Weight training">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=85" alt="Fitness workout">
+        <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=800&q=85" alt="Gym equipment">
     </div>
 </section>
 
 <!-- TRAINERS -->
-<section class="reveal" id="trainers">
-    <h2 class="section-title">OUR <span>TRAINERS</span></h2>
+
+<section id="trainers" class="reveal">
+    <div class="section-title">
+        <h2>OUR <span>TRAINERS</span></h2>
+        <p>Professional guidance for your fitness journey.</p>
+    </div>
 
     <div class="cards">
         <div class="card trainer">
-            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=600" alt="Trainer">
+            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=700&q=85" alt="Fitness trainer">
+            <h3>Fitness Trainer</h3>
+            <p>Strength and workout guidance.</p>
+        </div>
+
+        <div class="card trainer">
+            <img src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa?auto=format&fit=crop&w=700&q=85" alt="Personal training">
+            <h3>Personal Trainer</h3>
+            <p>Individual training support.</p>
+        </div>
+
+        <div class="card trainer">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=85" alt="Strength training">
             <h3>Strength Coach</h3>
-            <p>Strength and conditioning guidance.</p>
-        </div>
-
-        <div class="card trainer">
-            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600" alt="Fitness trainer">
-            <h3>Fitness Coach</h3>
-            <p>Personal workout guidance.</p>
-        </div>
-
-        <div class="card trainer">
-            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600" alt="Workout coach">
-            <h3>Cardio Coach</h3>
-            <p>Cardio and endurance training.</p>
+            <p>Guidance for strength exercises.</p>
         </div>
     </div>
 </section>
 
 <!-- MEMBERSHIP -->
-<section class="dark-section reveal" id="plans">
-    <h2 class="section-title">MEMBERSHIP <span>PLANS</span></h2>
+
+<section id="plans" class="reveal">
+    <div class="section-title">
+        <h2>MEMBERSHIP <span>PLANS</span></h2>
+        <p>Choose a plan that suits your schedule.</p>
+    </div>
 
     <div class="cards">
         <div class="card">
-            <h3>Basic Plan</h3>
+            <h3>BASIC PLAN</h3>
             <div class="price">₹999</div>
             <p>1 Month Membership</p>
-            <p>Gym Access</p>
-            <br>
-            <button class="btn" onclick="selectPlan('Basic Plan')">Choose Plan</button>
+            <ul>
+                <li>✔ Gym Access</li>
+                <li>✔ Basic Equipment</li>
+                <li>✔ General Guidance</li>
+            </ul>
+            <a href="#register" class="btn">JOIN NOW</a>
         </div>
 
         <div class="card">
-            <h3>Premium Plan</h3>
+            <h3>PREMIUM PLAN</h3>
             <div class="price">₹2499</div>
             <p>3 Months Membership</p>
-            <p>Gym + Cardio Access</p>
-            <br>
-            <button class="btn" onclick="selectPlan('Premium Plan')">Choose Plan</button>
+            <ul>
+                <li>✔ Gym Access</li>
+                <li>✔ Cardio Training</li>
+                <li>✔ Trainer Guidance</li>
+            </ul>
+            <a href="#register" class="btn">JOIN NOW</a>
         </div>
 
         <div class="card">
-            <h3>Pro Plan</h3>
+            <h3>PRO PLAN</h3>
             <div class="price">₹4999</div>
             <p>6 Months Membership</p>
-            <p>All Gym Facilities</p>
-            <br>
-            <button class="btn" onclick="selectPlan('Pro Plan')">Choose Plan</button>
+            <ul>
+                <li>✔ Gym Access</li>
+                <li>✔ Personal Guidance</li>
+                <li>✔ Fitness Support</li>
+            </ul>
+            <a href="#register" class="btn">JOIN NOW</a>
         </div>
     </div>
 </section>
 
 <!-- REGISTRATION -->
-<section class="reveal" id="register">
-    <h2 class="section-title">MEMBER <span>REGISTRATION</span></h2>
 
-    <form class="form-box" id="registrationForm">
-        <input type="text" placeholder="Full Name" required>
-        <input type="email" placeholder="Email Address" required>
-        <input type="tel" placeholder="Phone Number" required>
-        <input type="number" placeholder="Age" min="13" max="100" required>
+<section id="register" class="reveal">
+    <div class="section-title">
+        <h2>MEMBER <span>REGISTRATION</span></h2>
+        <p>Start your fitness journey with us.</p>
+    </div>
 
-        <select id="selectedPlan" required>
+    <form onsubmit="registerMember(event)">
+        <input type="text" placeholder="Enter Your Name" required>
+        <input type="email" placeholder="Enter Your Email" required>
+        <input type="tel" placeholder="Enter Phone Number" required>
+
+        <select required>
             <option value="">Select Membership Plan</option>
-            <option>Basic Plan</option>
-            <option>Premium Plan</option>
-            <option>Pro Plan</option>
+            <option>Basic Plan - ₹999</option>
+            <option>Premium Plan - ₹2499</option>
+            <option>Pro Plan - ₹4999</option>
         </select>
 
-        <textarea placeholder="Your fitness goals (optional)" rows="3"></textarea>
-
-        <button class="btn" type="submit">REGISTER NOW</button>
-        <p class="message" id="registrationMessage"></p>
+        <button type="submit" class="btn">REGISTER NOW</button>
     </form>
 </section>
 
-<!-- ACTIVITY PLANNER -->
-<section class="dark-section reveal" id="planner">
-    <h2 class="section-title">FITNESS <span>ACTIVITY PLANNER</span></h2>
-
-    <div class="planner">
-        <h3>Plan Your Workout</h3>
-
-        <select id="activity">
-            <option value="">Choose Activity</option>
-            <option>Walking</option>
-            <option>Cardio</option>
-            <option>Strength Training</option>
-            <option>Yoga</option>
-            <option>Cycling</option>
-        </select>
-
-        <input type="number" id="duration"
-        placeholder="Duration in minutes" min="1" max="300">
-
-        <button class="btn" onclick="createPlan()">CREATE MY PLAN</button>
-
-        <p class="message" id="planMessage"></p>
-    </div>
-</section>
-
 <!-- CONTACT -->
-<section class="reveal" id="contact">
-    <h2 class="section-title">CONTACT <span>US</span></h2>
 
-    <p>📍 Location: Erode, Tamil Nadu</p>
-    <p>📞 Phone: +91 98765 43210</p>
-    <p>✉ Email: ironforce@gmail.com</p>
+<section id="contact" class="contact reveal">
+    <div class="section-title">
+        <h2>CONTACT <span>US</span></h2>
+        <p>We are ready to support your fitness journey.</p>
+    </div>
 
-    <a href="mailto:ironforce@gmail.com" class="btn">CONTACT NOW</a>
+    <p>📍 OCTANE FITNESS STUDIO</p>
+    <p>📞 +91 8667881124</p>
+    <p>✉ octanefitness@gmail.com</p>
+    <p>⏰ Monday - Saturday | 5 AM - 10 PM</p>
+
+    <a href="#register" class="btn">BECOME A MEMBER</a>
 </section>
 
-<!-- FOOTER -->
 <footer>
-    <h3 class="logo">IRON FORCE</h3>
-    <p>Train Hard | Stay Strong | Be Healthy</p>
-    <p>© 2026 IRON FORCE FITNESS CLUB. All Rights Reserved.</p>
+    <p>© 2026 OCTANE FITNESS STUDIO | ALL RIGHTS RESERVED</p>
+    <p>POWER • STRENGTH • FITNESS</p>
 </footer>
-
-<!-- LOGIN / SIGNUP MODAL -->
-<div class="modal" id="loginModal">
-    <div class="modal-content">
-
-        <span class="close" onclick="closeModal()">&times;</span>
-
-        <h2 id="modalTitle">LOGIN</h2>
-
-        <form id="accountForm">
-            <input type="text" id="accountName"
-            placeholder="Full Name" style="display:none;">
-
-            <input type="email" id="accountEmail"
-            placeholder="Email Address" required>
-
-            <input type="password" id="accountPassword"
-            placeholder="Password" required minlength="6">
-
-            <button type="submit" class="btn" id="accountButton">LOGIN</button>
-        </form>
-
-        <p class="switch">
-            <span id="switchText">Don't have an account?</span>
-            <span onclick="toggleAccount()" id="switchButton"> Sign Up</span>
-        </p>
-
-        <p class="message" id="accountMessage"></p>
-    </div>
-</div>
 
 <script>
 
-/* SMOOTH SCROLL REVEAL */
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
+// Mobile Menu
+
+function toggleMenu(){
+    document.getElementById("navbar").classList.toggle("show");
+}
+
+function closeMenu(){
+    document.getElementById("navbar").classList.remove("show");
+}
+
+// Scroll Reveal Animation
+
+const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
             entry.target.classList.add("active");
         }
     });
-}, { threshold: 0.15 });
+},{threshold:0.12});
 
-document.querySelectorAll(".reveal").forEach(element => {
+document.querySelectorAll(".reveal").forEach(element=>{
     observer.observe(element);
 });
 
-/* LOGIN MODAL */
-function openModal() {
-    document.getElementById("loginModal").style.display = "flex";
+// Registration Demo
+
+function registerMember(event){
+    event.preventDefault();
+    alert("Thank you for choosing OCTANE FITNESS STUDIO! Registration demo completed.");
 }
-
-function closeModal() {
-    document.getElementById("loginModal").style.display = "none";
-}
-
-let signupMode = false;
-
-function toggleAccount() {
-    signupMode = !signupMode;
-
-    document.getElementById("modalTitle").textContent =
-        signupMode ? "CREATE ACCOUNT" : "LOGIN";
-
-    document.getElementById("accountName").style.display =
-        signupMode ? "block" : "none";
-
-    document.getElementById("accountName").required = signupMode;
-
-    document.getElementById("accountButton").textContent =
-        signupMode ? "SIGN UP" : "LOGIN";
-
-    document.getElementById("switchText").textContent =
-        signupMode ? "Already have an account?" : "Don't have an account?";
-
-    document.getElementById("switchButton").textContent =
-        signupMode ? " Login" : " Sign Up";
-
-    document.getElementById("accountMessage").textContent = "";
-}
-
-/* DEMO ACCOUNT FORM */
-document.getElementById("accountForm").addEventListener("submit", function(e) {
-    e.preventDefault();
-
-    const email = document.getElementById("accountEmail").value;
-    const password = document.getElementById("accountPassword").value;
-
-    if (signupMode) {
-        const name = document.getElementById("accountName").value;
-
-        document.getElementById("accountMessage").textContent =
-            "Demo signup successful! Welcome, " + name + ".";
-
-    } else {
-        document.getElementById("accountMessage").textContent =
-            "Demo login form submitted for " + email + ".";
-    }
-
-    this.reset();
-});
-
-/* SELECT MEMBERSHIP */
-function selectPlan(plan) {
-    document.getElementById("selectedPlan").value = plan;
-
-    document.getElementById("register").scrollIntoView({
-        behavior: "smooth"
-    });
-}
-
-/* REGISTRATION FORM */
-document.getElementById("registrationForm").addEventListener("submit", function(e) {
-    e.preventDefault();
-
-    document.getElementById("registrationMessage").textContent =
-        "Registration submitted successfully! Thank you for choosing IRON FORCE.";
-
-    this.reset();
-});
-
-/* ACTIVITY PLANNER */
-function createPlan() {
-    const activity = document.getElementById("activity").value;
-    const duration = Number(document.getElementById("duration").value);
-
-    if (!activity || !duration || duration < 1 || duration > 300) {
-        document.getElementById("planMessage").textContent =
-            "Please select an activity and enter a valid duration.";
-        return;
-    }
-
-    document.getElementById("planMessage").textContent =
-        "Your activity plan: " + activity + " for " + duration +
-        " minutes. Stay consistent and take breaks as needed!";
-}
-
-/* CLOSE MODAL ON BACKGROUND CLICK */
-document.getElementById("loginModal").addEventListener("click", function(e) {
-    if (e.target === this) closeModal();
-});
 
 </script>
 
