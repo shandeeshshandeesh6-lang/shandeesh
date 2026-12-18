@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IRON FORCE | Premium Fitness</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101010;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #080808;
+}
+
+.logo {
+    font-size: 27px;
+    color: #ff3030;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #ff3030;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(90deg, #000000 25%, #00000088),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600")
+    center/cover;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #ff3030;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff3030;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+    color: #ff3030;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.section-title span {
+    color: #ff3030;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #1c1c1c;
+    padding: 30px 20px;
+    border-radius: 10px;
+    border-bottom: 3px solid #ff3030;
+}
+
+.card h3 {
+    color: #ff3030;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.about {
+    background: #181818;
+}
+
+.price {
+    font-size: 32px;
+    color: #ff3030;
+    margin: 20px 0;
+}
+
+.contact {
+    background: #181818;
+}
+
+.contact p {
+    margin: 15px;
+    color: #ddd;
+}
+
+footer {
+    background: #050505;
+    padding: 25px;
+    text-align: center;
+    color: #aaa;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">IRON FORCE</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#plans">Plans</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div>
+        <h1>BUILD YOUR<br><span>BEST VERSION</span></h1>
+        <p>Train Hard. Stay Strong. Never Give Up.</p>
+        <a href="#plans" class="btn">JOIN OUR GYM</a>
+    </div>
+</div>
+
+<section class="about" id="about">
+    <h2 class="section-title">ABOUT <span>US</span></h2>
+    <p>Welcome to IRON FORCE FITNESS CLUB!
+    We provide a motivating environment, modern equipment
+    and professional fitness guidance to help you achieve
+    your fitness goals.</p>
+</section>
+
+<section id="services">
+    <h2 class="section-title">OUR <span>SERVICES</span></h2>
+    <div class="cards">
+        <div class="card">
+            <h3>💪 Strength Training</h3>
+            <p>Build strength with professional training and modern equipment.</p>
+        </div>
+        <div class="card">
+            <h3>🏃 Cardio Training</h3>
+            <p>Improve stamina and fitness with cardio workouts.</p>
+        </div>
+        <div class="card">
+            <h3>🏋️ Personal Training</h3>
+            <p>Get personalized fitness guidance from trainers.</p>
+        </div>
+        <div class="card">
+            <h3>🧘 Yoga & Fitness</h3>
+            <p>Improve flexibility, balance and overall wellness.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="plans">
+    <h2 class="section-title">MEMBERSHIP <span>PLANS</span></h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Basic Plan</h3>
+            <div class="price">₹999</div>
+            <p>1 Month Membership</p>
+            <p>Gym Access</p>
+            <br>
+            <a href="#contact" class="btn">Choose Plan</a>
+        </div>
+
+        <div class="card">
+            <h3>Premium Plan</h3>
+            <div class="price">₹2499</div>
+            <p>3 Months Membership</p>
+            <p>Gym + Cardio Access</p>
+            <br>
+            <a href="#contact" class="btn">Choose Plan</a>
+        </div>
+
+        <div class="card">
+            <h3>Pro Plan</h3>
+            <div class="price">₹4999</div>
+            <p>6 Months Membership</p>
+            <p>All Gym Facilities</p>
+            <br>
+            <a href="#contact" class="btn">Choose Plan</a>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">CONTACT <span>US</span></h2>
+    <p>📍 Location: Erode, Tamil Nadu</p>
+    <p>📞 Phone: +91 98765 43210</p>
+    <p>✉ Email: ironforce@gmail.com</p>
+    <a href="mailto:ironforce@gmail.com" class="btn">CONTACT NOW</a>
+</section>
+
+<footer>
+    <p>© 2026 IRON FORCE FITNESS CLUB. All Rights Reserved.</p>
+    <p>Train Hard | Stay Strong | Be Healthy</p>
+</footer>
+
+</body>
+</html>
